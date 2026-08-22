@@ -1,0 +1,174 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  height:100vh;
+  background:#2f3136;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.wrapper{
+  width:950px;
+  height:520px;
+  background:#f2f2f2;
+  border-radius:18px;
+  display:flex;
+  overflow:hidden;
+}
+
+/* LEFT ART */
+.art{
+  flex:1;
+  position:relative;
+}
+
+.char{
+  position:absolute;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-12px);}
+}
+
+.char .eye{
+  width:6px;
+  height:6px;
+  background:#000;
+  border-radius:50%;
+  position:absolute;
+  top:40px;
+}
+
+.char .eye:first-child{ left:30px; }
+.char .eye:last-child{ right:30px; }
+
+/* Shapes */
+.orange{
+  width:200px;
+  height:130px;
+  background:#ff8c32;
+  border-radius:120px 120px 0 0;
+  bottom:0;
+  left:40px;
+}
+
+.purple{
+  width:110px;
+  height:210px;
+  background:#7b2cff;
+  top:120px;
+  left:120px;
+}
+
+.black{
+  width:60px;
+  height:170px;
+  background:#2b2b2b;
+  bottom:40px;
+  left:240px;
+}
+
+.yellow{
+  width:90px;
+  height:160px;
+  background:#ffd600;
+  border-radius:60px;
+  bottom:0;
+  left:300px;
+}
+
+/* RIGHT CARD */
+.card{
+  width:380px;
+  background:#fff;
+  padding:40px;
+  animation: slide 0.8s ease;
+}
+
+@keyframes slide{
+  from{transform:translateX(50px); opacity:0;}
+  to{transform:translateX(0); opacity:1;}
+}
+
+.card h2{
+  font-size:24px;
+  margin-bottom:5px;
+}
+
+.card p{
+  color:#777;
+  font-size:14px;
+  margin-bottom:25px;
+}
+
+.card label{
+  font-size:12px;
+  color:#777;
+}
+
+.card input{
+  width:100%;
+  border:none;
+  border-bottom:2px solid #ddd;
+  padding:8px 0;
+  margin-bottom:18px;
+  outline:none;
+}
+
+.card input:focus{
+  border-color:#000;
+}
+
+.row{
+  display:flex;
+  justify-content:space-between;
+  font-size:12px;
+  margin-bottom:20px;
+}
+
+.row a{
+  text-decoration:none;
+  color:#555;
+}
+
+.login{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:25px;
+  background:#222;
+  color:#fff;
+  cursor:pointer;
+}
+
+.google{
+  margin-top:12px;
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:25px;
+  background:#f3f3f3;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  cursor:pointer;
+}
+
+.google img{
+  width:18px;
+}
+
+.signup{
+  margin-top:18px;
+  font-size:13px;
+  text-align:center;
+}
